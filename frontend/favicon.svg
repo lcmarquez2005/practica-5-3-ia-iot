@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Voz IA IoT">
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <rect x="24" y="12" width="16" height="24" rx="8" fill="#38bdf8"/>
+  <path d="M18 30a14 14 0 0 0 28 0" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="32" y1="44" x2="32" y2="53" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="22" y1="53" x2="42" y2="53" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+</svg>
